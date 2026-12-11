@@ -96,6 +96,11 @@ remplissage géant qui écrasait la mémoire voisine. Sans conséquence visible 
 défaut faisait planter l'appareil (Single Freq., Find Freq.) dès qu'elle a servi au réseau. Les fonctions de dessin
 sont maintenant bornées à l'écran.
 
+Une dernière revue du code a encore corrigé quelques points : l'API réseau qui pouvait se bloquer quand l'appli
+abandonnait des requêtes, un petit débordement de mémoire à l'affichage de la batterie (présent depuis la 1.0A),
+un arrêt complet si on réglait le câble à distance sans carte SD, et le refus des requêtes lancées par d'autres
+sites web. Les bugs déjà présents dans la 1.0A d'origine ont été proposés au projet de KD8CEC / DH1AKF.
+
 ## La version 2 : des fonctions reprises des VNA
 
 L'idée de la version 2 est simple : donner au Mini1300 ce qui rend les NanoVNA si pratiques au quotidien.

@@ -91,6 +91,11 @@ Some original screens drew outside the display: an empty rectangle gave a negati
 overwrote the memory next to the screen. Harmless while that memory was unused, this bug crashed the unit
 (Single Freq., Find Freq.) once the network used it. Drawing functions are now clipped to the screen.
 
+A final code review fixed a few more things: the network API could lock up when the app abandoned requests, a
+small memory overflow in the battery display (present since 1.0A), a full halt when the cable length was set
+remotely without an SD card, and requests started by other web sites are now refused. The bugs already present in
+the original 1.0A were proposed upstream to the KD8CEC / DH1AKF project.
+
 ## Version 2: functions taken from VNAs
 
 The idea behind version 2 is simple: give the Mini1300 what makes the NanoVNAs so handy day to day.
