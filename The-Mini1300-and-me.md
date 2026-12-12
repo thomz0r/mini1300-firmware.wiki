@@ -114,6 +114,11 @@ The idea behind version 2 is simple: give the Mini1300 what makes the NanoVNAs s
   `.s1p` export, generator, and above all **the Mini1300 screen live**, where a mouse click is a touch on the
   screen. The whole instrument can be driven from the desk.
 - **Memory**: calibration tables moved to SDRAM to make room for the network.
+- **Audio and PTT over the network**: the app's Audio / PTT tab carries the sound both ways (UDP 5026) and keys the
+  transmitter through the PB4 output, with safeties that drop PTT as soon as the stream stops.
+- **Fixes from the official EU1KY firmware 1.04**: SD card lock-up in the DMA callbacks, screen buffers in the
+  SDRAM heap, BMP header parsing, snapshot screens in the theme colour, `Z RI R 50` Touchstone format. With them,
+  2.0 is the final version of this firmware.
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
