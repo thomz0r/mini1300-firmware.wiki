@@ -134,7 +134,9 @@ Après la 2.0, quelques étapes de plus :
   bouton **Line Z0** dans l'écran TDR qui trouve la fréquence du quart d'onde et donne le Z0 et la longueur du câble.
   Plus la boucle audio du codec coupée et un correctif du clavier à l'écran.
 - **2.2-1, plus robuste** : si le Si5351 bloque le bus I2C, le firmware le libère et recommence au lieu d'échouer ;
-  et l'écran Audio DSP s'écoute depuis l'ordinateur.
+  l'écran Audio DSP s'écoute depuis l'ordinateur ; la calibration OSL devient un assistant pas à pas (consigne,
+  progression, contrôle de chaque étalon, vérification avant d'enregistrer) ; la calibration matérielle est protégée
+  par des copies ; l'heure se règle par NTP, à la demande ou dès que l'Ethernet est branché.
 
 Le résultat, c'est un analyseur que je continue d'utiliser sur le terrain avec son écran, et que je peux aussi
 piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.

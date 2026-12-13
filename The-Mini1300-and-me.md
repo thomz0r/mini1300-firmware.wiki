@@ -127,7 +127,9 @@ After 2.0, a few more steps:
   button in the TDR screen that finds the quarter-wave frequency and gives the cable's Z0 and length. Also the audio
   codec loopback removed and an on-screen keyboard fix.
 - **2.2-1, more robust**: if the Si5351 hangs the I2C bus, the firmware frees it and retries instead of failing; and
-  the Audio DSP screen can be heard from the computer.
+  the Audio DSP screen can be heard from the computer; the OSL calibration becomes a step-by-step assistant
+  (instructions, progress, check of each standard, check before saving); the HW calibration is protected by
+  backups; the clock is set by NTP, on demand or as soon as the Ethernet is connected.
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
