@@ -1,6 +1,6 @@
 **Français** · [English](The-Mini1300-and-me)
 
-# Le Mini1300 et moi : pourquoi ce firmware 2.0
+# Le Mini1300 et moi : pourquoi ce firmware
 
 ## Un appareil que j'utilise depuis des années
 
@@ -15,7 +15,7 @@ polices pixelisées, et aucun moyen confortable de travailler depuis un ordinate
 était temps de relifter un peu le produit.
 
 Ce wiki raconte ce travail : ce que l'appareil sait faire, ses limites, comment il se situe face aux petits VNA
-actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.0.
+actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.2-1.
 
 ## Ce qu'il y a dans la boîte
 
@@ -123,7 +123,18 @@ L'idée de la version 2 est simple : donner au Mini1300 ce qui rend les NanoVNA 
   passe l'émetteur en émission par la sortie PB4, avec des sécurités qui relâchent le PTT dès que le flux s'arrête.
 - **Correctifs du firmware officiel EU1KY 1.04** : blocage de la carte SD dans les rappels DMA, tampons des écrans
   dans le tas SDRAM, analyse d'en-tête BMP, écrans des captures dans la couleur du thème, format Touchstone
-  `Z RI R 50`. Avec eux, la 2.0 est la version finale de ce firmware.
+  `Z RI R 50`.
+
+Après la 2.0, quelques étapes de plus :
+
+- **2.1, plus de scintillement** : chaque mise à jour de l'écran est dessinée dans la couche d'affichage cachée,
+  puis montrée au retour vertical suivant, avec une couche par banc de SDRAM comme dans le firmware EU1KY d'origine.
+  Plus les correctifs EU1KY 1.05.
+- **2.2, longueur et Z0 d'un câble** : la longueur électrique d'une ligne ouverte en degrés dans Single Freq., et un
+  bouton **Line Z0** dans l'écran TDR qui trouve la fréquence du quart d'onde et donne le Z0 et la longueur du câble.
+  Plus la boucle audio du codec coupée et un correctif du clavier à l'écran.
+- **2.2-1, plus robuste** : si le Si5351 bloque le bus I2C, le firmware le libère et recommence au lieu d'échouer ;
+  et l'écran Audio DSP s'écoute depuis l'ordinateur.
 
 Le résultat, c'est un analyseur que je continue d'utiliser sur le terrain avec son écran, et que je peux aussi
 piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
@@ -131,7 +142,7 @@ piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
 ## Liens
 
 - Code, firmware et manuels : [dépôt GitHub](https://github.com/thomz0r/mini1300-firmware) ·
-  [release 2.0](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.0)
+  [dernière release (2.2-1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-1)
 - Manuel d'utilisation 2.0 : [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf) ·
   [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf)
 - Projet d'origine : [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·

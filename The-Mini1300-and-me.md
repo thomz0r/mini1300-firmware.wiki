@@ -1,6 +1,6 @@
 [Français](Le-Mini1300-et-moi) · **English**
 
-# The Mini1300 and me: why this 2.0 firmware
+# The Mini1300 and me: why this firmware
 
 ## An instrument I have used for years
 
@@ -14,7 +14,7 @@ mismatched antenna), crashes in some screens, a dated interface with pixelated f
 from a computer. The hardware deserved better: it was time to give the product a facelift.
 
 This wiki tells that story: what the instrument can do, its limits, how it compares with today's small VNAs, and
-what was fixed and added up to version 2.0.
+what was fixed and added up to version 2.2-1.
 
 ## What is in the box
 
@@ -117,8 +117,17 @@ The idea behind version 2 is simple: give the Mini1300 what makes the NanoVNAs s
 - **Audio and PTT over the network**: the app's Audio / PTT tab carries the sound both ways (UDP 5026) and keys the
   transmitter through the PB4 output, with safeties that drop PTT as soon as the stream stops.
 - **Fixes from the official EU1KY firmware 1.04**: SD card lock-up in the DMA callbacks, screen buffers in the
-  SDRAM heap, BMP header parsing, snapshot screens in the theme colour, `Z RI R 50` Touchstone format. With them,
-  2.0 is the final version of this firmware.
+  SDRAM heap, BMP header parsing, snapshot screens in the theme colour, `Z RI R 50` Touchstone format.
+
+After 2.0, a few more steps:
+
+- **2.1, no more flicker**: every screen update is drawn in the hidden display layer, then shown at the next
+  vertical blanking, with each layer in its own SDRAM bank as in the original EU1KY firmware. Also the EU1KY 1.05 fixes.
+- **2.2, cable length and Z0**: the electrical length of an open line in degrees in Single Freq., and a **Line Z0**
+  button in the TDR screen that finds the quarter-wave frequency and gives the cable's Z0 and length. Also the audio
+  codec loopback removed and an on-screen keyboard fix.
+- **2.2-1, more robust**: if the Si5351 hangs the I2C bus, the firmware frees it and retries instead of failing; and
+  the Audio DSP screen can be heard from the computer.
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
@@ -126,7 +135,7 @@ NanoVNA, with its known limits in UHF.
 ## Links
 
 - Code, firmware and manuals: [GitHub repository](https://github.com/thomz0r/mini1300-firmware) ·
-  [2.0 release](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.0)
+  [latest release (2.2-1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-1)
 - 2.0 user manual: [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf) ·
   [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
 - Original project: [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·
