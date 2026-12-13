@@ -14,7 +14,7 @@ mismatched antenna), crashes in some screens, a dated interface with pixelated f
 from a computer. The hardware deserved better: it was time to give the product a facelift.
 
 This wiki tells that story: what the instrument can do, its limits, how it compares with today's small VNAs, and
-what was fixed and added up to version 2.2-1.
+what was fixed and added up to version 2.2-2.
 
 ## What is in the box
 
@@ -130,6 +130,8 @@ After 2.0, a few more steps:
   the Audio DSP screen can be heard from the computer; the OSL calibration becomes a step-by-step assistant
   (instructions, progress, check of each standard, check before saving); the HW calibration is protected by
   backups; the clock is set by NTP, on demand or as soon as the Ethernet is connected.
+- **2.2-2**: fixes found by reviewing the code (load value checked during calibration, no saving of an
+  out-of-range HW calibration, NTP retried and re-synced every day).
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
@@ -137,7 +139,7 @@ NanoVNA, with its known limits in UHF.
 ## Links
 
 - Code, firmware and manuals: [GitHub repository](https://github.com/thomz0r/mini1300-firmware) ·
-  [latest release (2.2-1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-1)
+  [latest release (2.2-2)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-2)
 - 2.0 user manual: [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf) ·
   [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
 - Original project: [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·

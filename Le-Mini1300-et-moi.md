@@ -15,7 +15,7 @@ polices pixelisées, et aucun moyen confortable de travailler depuis un ordinate
 était temps de relifter un peu le produit.
 
 Ce wiki raconte ce travail : ce que l'appareil sait faire, ses limites, comment il se situe face aux petits VNA
-actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.2-1.
+actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.2-2.
 
 ## Ce qu'il y a dans la boîte
 
@@ -137,6 +137,8 @@ Après la 2.0, quelques étapes de plus :
   l'écran Audio DSP s'écoute depuis l'ordinateur ; la calibration OSL devient un assistant pas à pas (consigne,
   progression, contrôle de chaque étalon, vérification avant d'enregistrer) ; la calibration matérielle est protégée
   par des copies ; l'heure se règle par NTP, à la demande ou dès que l'Ethernet est branché.
+- **2.2-2** : corrections trouvées en relisant le code (valeur de la charge contrôlée pendant la calibration,
+  pas d'enregistrement d'une calibration matérielle hors limites, NTP relancé et resynchronisé chaque jour).
 
 Le résultat, c'est un analyseur que je continue d'utiliser sur le terrain avec son écran, et que je peux aussi
 piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
@@ -144,7 +146,7 @@ piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
 ## Liens
 
 - Code, firmware et manuels : [dépôt GitHub](https://github.com/thomz0r/mini1300-firmware) ·
-  [dernière release (2.2-1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-1)
+  [dernière release (2.2-2)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-2)
 - Manuel d'utilisation 2.0 : [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf) ·
   [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf)
 - Projet d'origine : [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·
