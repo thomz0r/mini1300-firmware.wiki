@@ -14,7 +14,7 @@ mismatched antenna), crashes in some screens, a dated interface with pixelated f
 from a computer. The hardware deserved better: it was time to give the product a facelift.
 
 This wiki tells that story: what the instrument can do, its limits, how it compares with today's small VNAs, and
-what was fixed and added up to version 2.2-2.
+what was fixed and added up to version 2.4.1.
 
 ## What is in the box
 
@@ -132,6 +132,14 @@ After 2.0, a few more steps:
   backups; the clock is set by NTP, on demand or as soon as the Ethernet is connected.
 - **2.2-2**: fixes found by reviewing the code (load value checked during calibration, no saving of an
   out-of-range HW calibration, NTP retried and re-synced every day).
+- **2.3, new look**: dark theme and smooth curves on every screen, one bottom bar (Home, Back, ?), and a built-in
+  help in English and French on the SD card.
+- **2.4.0, updates from GitHub**: help, pictures and certificates downloaded over HTTPS, an orange dot when a new
+  firmware is out; calculations reviewed (TDR step response as a running sum, median averaging with 3σ rejection,
+  interpolated crystal Fs and Fp); new settings screens.
+- **2.4.1, calibration made clear**: a Calibration menu in four tiles with their state, a warning before measuring
+  with no calibration, drawings of the standard to screw on in the OSL assistant, and the web flasher address with
+  a QR code when a new firmware is out.
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
@@ -139,7 +147,7 @@ NanoVNA, with its known limits in UHF.
 ## Links
 
 - Code, firmware and manuals: [GitHub repository](https://github.com/thomz0r/mini1300-firmware) ·
-  [latest release (2.2-2)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.2-2)
+  [latest release (2.4.1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.1)
 - 2.0 user manual: [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf) ·
   [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
 - Original project: [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·

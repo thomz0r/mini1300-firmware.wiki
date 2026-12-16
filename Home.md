@@ -1,23 +1,25 @@
-# Mini1300 firmware 2.2-2
+# Mini1300 firmware 2.4.1
 
-**Français** — Firmware modernisé pour l'analyseur d'antenne Mini1300 (EU1KY AA v3) : corrections de bugs, nouvelle
-interface, compatibilité NanoVNA-Saver, compensation de câble, pilotage par le réseau, audio et PTT par le réseau,
-correctifs EU1KY 1.04 et 1.05. Depuis la 2.0 : écran sans scintillement (2.1), longueur et Z0 d'un câble (2.2),
-déblocage automatique du Si5351, Audio DSP écouté depuis l'ordinateur, assistant de calibration pas à pas et heure
-par NTP (2.2-1), corrections de relecture (2.2-2).
-Lire : **[Le Mini1300 et moi : pourquoi ce firmware](Le-Mini1300-et-moi)**
-
-**English** — Modernised firmware for the Mini1300 antenna analyzer (EU1KY AA v3): bug fixes, new interface,
-NanoVNA-Saver compatibility, cable compensation, network control, audio and PTT over the network, fixes from EU1KY
-firmware 1.04 and 1.05. Since 2.0: no more screen flicker (2.1), cable length and Z0 (2.2), automatic Si5351
-unlock, Audio DSP heard from the computer, step-by-step calibration assistant and clock by NTP (2.2-1), review fixes (2.2-2).
+**English** — Modernised firmware for the Mini1300 antenna analyzer (EU1KY AA v3): new interface, built-in help,
+updates from GitHub, step-by-step calibration, Ethernet control with audio and PTT, NanoVNA-Saver support.
+New in 2.4.1: a Calibration menu in four tiles with their state, a warning before measuring uncalibrated,
+drawings in the OSL assistant, and the web flasher address with a QR code when a new firmware is out.
 Read: **[The Mini1300 and me: why this firmware](The-Mini1300-and-me)**
+
+**Français** — Firmware modernisé pour l'analyseur d'antenne Mini1300 (EU1KY AA v3) : nouvelle interface, aide
+intégrée, mises à jour depuis GitHub, calibration pas à pas, pilotage par Ethernet avec audio et PTT, compatibilité
+NanoVNA-Saver. Nouveau en 2.4.1 : un menu Calibration en quatre tuiles avec leur état, un avertissement avant de
+mesurer sans calibration, des dessins dans l'assistant OSL, et l'adresse du flasheur web avec un QR code quand un
+nouveau firmware sort.
+Lire : **[Le Mini1300 et moi : pourquoi ce firmware](Le-Mini1300-et-moi)**
 
 ![Main menu](https://raw.githubusercontent.com/thomz0r/mini1300-firmware/main/docs/manual/img/menu.png)
 
-## Téléchargements · Downloads
+## Downloads · Téléchargements
 
-- Firmware : [mini1300-2.2-2.bin](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.2-2/mini1300-2.2-2.bin) · [flasheur web / web flasher](https://thomz0r.github.io/mini1300-firmware/flasher/)
-- Manuel (2.0, toujours valable ; nouveautés dans le README) : [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
-- Manual (2.0, still valid; what's new is in the README): [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf)
+- Firmware 2.4.1: [mini1300-2.4.1.bin](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.1/mini1300-2.4.1.bin) · [release notes](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.1)
+- Help for the SD card · Aide pour la carte SD: [help-en.zip](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.1/help-en.zip) · [help-fr.zip](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.1/help-fr.zip) (or Settings > Update)
+- [Web flasher · Flasheur web](https://thomz0r.github.io/mini1300-firmware/flasher/) (Chrome / Edge): installs 2.4.0 for now; 2.4.1 is flashed with `pyocd` (see the README)
+- A microSD card is required · Carte microSD obligatoire (settings and calibrations in `/aa`)
+- Manual 2.0 (PDF): [English](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf) · [Français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
 - Sources: [github.com/thomz0r/mini1300-firmware](https://github.com/thomz0r/mini1300-firmware)
