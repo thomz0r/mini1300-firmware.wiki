@@ -1,5 +1,5 @@
 - [Accueil · Home](Home)
 - [Le Mini1300 et moi](Le-Mini1300-et-moi)
 - [The Mini1300 and me](The-Mini1300-and-me)
-- [Manuel FR (PDF)](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
-- [Manual EN (PDF)](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf)
+- [Manuel FR (PDF)](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/manuel-mini1300-2.4.2-fr.pdf)
+- [Manual EN (PDF)](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/mini1300-2.4.2-manual-en.pdf)

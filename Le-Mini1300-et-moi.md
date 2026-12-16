@@ -15,7 +15,7 @@ polices pixelisées, et aucun moyen confortable de travailler depuis un ordinate
 était temps de relifter un peu le produit.
 
 Ce wiki raconte ce travail : ce que l'appareil sait faire, ses limites, comment il se situe face aux petits VNA
-actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.4.1.
+actuels, et ce qui a été corrigé et ajouté jusqu'à la version 2.4.2.
 
 ## Ce qu'il y a dans la boîte
 
@@ -147,6 +147,9 @@ Après la 2.0, quelques étapes de plus :
 - **2.4.1, une calibration plus claire** : un menu Calibration en quatre tuiles avec leur état, un avertissement avant
   de mesurer sans calibration, le dessin de l'étalon à visser dans l'assistant OSL, et l'adresse du flasheur web avec
   un QR code quand un nouveau firmware sort.
+- **2.4.2, de l'aide pour régler** : Tune SWR trouve la résonance et dit de raccourcir ou de rallonger l'antenne, le
+  curseur du balayage se place sur le ROS minimum, un réglage d'atténuateur en S21, des fichiers OSL nommés, un écran
+  Settings > Info, et le même protocole série sur la prise USB de la carte.
 
 Le résultat, c'est un analyseur que je continue d'utiliser sur le terrain avec son écran, et que je peux aussi
 piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
@@ -154,9 +157,9 @@ piloter depuis le PC comme un NanoVNA, avec ses limites connues en UHF.
 ## Liens
 
 - Code, firmware et manuels : [dépôt GitHub](https://github.com/thomz0r/mini1300-firmware) ·
-  [dernière release (2.4.1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.1)
-- Manuel d'utilisation 2.0 : [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf) ·
-  [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf)
+  [dernière release (2.4.2)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.2)
+- Manuel d'utilisation 2.4.2 : [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/manuel-mini1300-2.4.2-fr.pdf) ·
+  [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/mini1300-2.4.2-manual-en.pdf)
 - Projet d'origine : [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·
   [version KD8CEC / DH1AKF](https://github.com/maker99/antennaanalyzer-eu1ky-kd8cec---dh1akf)
 - [NanoVNA-Saver](https://github.com/NanoVNA-Saver/nanovna-saver)

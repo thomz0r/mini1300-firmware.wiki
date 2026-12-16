@@ -14,7 +14,7 @@ mismatched antenna), crashes in some screens, a dated interface with pixelated f
 from a computer. The hardware deserved better: it was time to give the product a facelift.
 
 This wiki tells that story: what the instrument can do, its limits, how it compares with today's small VNAs, and
-what was fixed and added up to version 2.4.1.
+what was fixed and added up to version 2.4.2.
 
 ## What is in the box
 
@@ -140,6 +140,9 @@ After 2.0, a few more steps:
 - **2.4.1, calibration made clear**: a Calibration menu in four tiles with their state, a warning before measuring
   with no calibration, drawings of the standard to screw on in the OSL assistant, and the web flasher address with
   a QR code when a new firmware is out.
+- **2.4.2, help while tuning**: Tune SWR finds the resonance and tells you to shorten or lengthen the antenna, the
+  sweep cursor goes to the minimum SWR, an attenuator setting in S21, named OSL files, a Settings > Info screen, and
+  the same serial protocol on the board's USB port.
 
 The result is an analyzer I keep using in the field with its own screen, and that I can also drive from the PC like a
 NanoVNA, with its known limits in UHF.
@@ -147,9 +150,9 @@ NanoVNA, with its known limits in UHF.
 ## Links
 
 - Code, firmware and manuals: [GitHub repository](https://github.com/thomz0r/mini1300-firmware) ·
-  [latest release (2.4.1)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.1)
-- 2.0 user manual: [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/mini1300-2.0-manual-en.pdf) ·
-  [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.0/manuel-mini1300-2.0-fr.pdf)
+  [latest release (2.4.2)](https://github.com/thomz0r/mini1300-firmware/releases/tag/v2.4.2)
+- 2.4.2 user manual: [English PDF](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/mini1300-2.4.2-manual-en.pdf) ·
+  [PDF en français](https://github.com/thomz0r/mini1300-firmware/releases/download/v2.4.2/manuel-mini1300-2.4.2-fr.pdf)
 - Original project: [EU1KY AA v3](https://github.com/EU1KY/eu1ky_aa_v3) ·
   [KD8CEC / DH1AKF version](https://github.com/maker99/antennaanalyzer-eu1ky-kd8cec---dh1akf)
 - [NanoVNA-Saver](https://github.com/NanoVNA-Saver/nanovna-saver)
